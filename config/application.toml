@@ -1,0 +1,10 @@
+[login]
+base_url = "http://localhost:8080/api/login/v1"
+
+[timeseries]
+base_url = "http://localhost:8080/api/timeseries/v1"
+
+[auth]
+username = "bob"
+password = "secret"
+email = "bob@gmail.com"

@@ -1,6 +1,19 @@
+[workspace]
+members = [".", "xtask"]
+
+resolver = "2"
+
 [package]
 name = "myrustapp"
 version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+authentication = { path = "generated/authentication" }
+login = { path = "generated/login" }
+timeseries = { path = "generated/timeseries" }
+
+config = "0.14"
+serde = { version = "1", features = ["derive"] }
+tokio = { version = "1", features = ["full"] }
+anyhow = "1.0.102"

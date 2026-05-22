@@ -1,0 +1,18 @@
+[package]
+name = "timeseries"
+version = "1.0.0"
+authors = ["OpenAPI Generator team and contributors"]
+description = "REST API for managing persons, addresses, and agreements with full bitemporal (valid-time + transaction-time) support as described by Richard Snodgrass.  ## Time Travel Use `validAt` and `transactionAt` query parameters on any GET endpoint to query the state of an entity at a specific point in the bitemporal plane.  ## Bitemporal Model - **Valid Time**: When the fact was true in the real world (`validFrom` / `validTo`) - **Transaction Time**: When the fact was recorded in the database (`transactionFrom` / `transactionTo`)  ## API Key Permissions All requests must include the `X-API-Key` header: - **READ_WRITE**: full access (GET, POST, PUT, DELETE) - **READ**: read-only access (GET only) - **ADMIN**: management/full access - **NO_ACCESS**: all requests denied "
+# Override this license by providing a License Object in the OpenAPI.
+license = "Unlicense"
+edition = "2018"
+
+[dependencies]
+serde = "^1.0"
+serde_derive = "^1.0"
+serde_json = "^1.0"
+url = "^2.2"
+uuid = { version = "^1.0", features = ["serde", "v4"] }
+[dependencies.reqwest]
+version = "^0.11"
+features = ["json", "multipart"]
